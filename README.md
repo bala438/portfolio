@@ -1,108 +1,70 @@
-# Personal Portfolio Website
+# Getting Started with Create React App
 
-A modern, responsive portfolio website built with React functional components demonstrating core React concepts.
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-## Features Demonstrated
+## Available Scripts
 
-### React Concepts Used:
-- **Functional Components** - All components are written as modern React functional components
-- **useState Hook** - State management for forms, navigation, and dynamic content
-- **useEffect Hook** - Side effects like timers and API simulations
-- **Conditional Rendering** - Dynamic content based on user interactions
-- **React Router** - Client-side routing for single-page application
-- **Lists & Keys** - Rendering arrays of data with proper keys
-- **Forms** - Controlled components with validation and error handling
+In the project directory, you can run:
 
-### Website Sections:
-1. **Home** - Hero section with real-time clock and visitor counter
-2. **About** - Tabbed interface showing skills, experience, and education
-3. **Projects** - Filterable project gallery with search functionality
-4. **Contact** - Contact form with validation and submission handling
+### `npm start`
 
-## How to Run
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-Since this project uses CDN links for React, no installation is required:
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
 
-1. Simply open `index.html` in your web browser
-2. The website will load and run immediately
+### `npm test`
 
-## Project Structure
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-```
-Portfolio/
-├── index.html          # Main HTML file with React CDN setup
-├── app.js             # All React components and logic
-├── styles.css         # Complete styling and responsive design
-└── README.md          # This file
-```
+### `npm run build`
 
-## Key Components
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
-### Navigation Component
-- Mobile-responsive hamburger menu
-- Active state management with useState
-- Smooth scrolling between sections
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
 
-### Home Component
-- Real-time clock using useEffect and setInterval
-- Simulated visitor counter with loading state
-- Call-to-action buttons with routing
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### About Component
-- Conditional rendering for detailed information
-- Tab-based content switching
-- Skills, experience, and education sections
+### `npm run eject`
 
-### Projects Component
-- List rendering with unique keys
-- Search and filter functionality
-- Featured project highlighting
-- Technology tags for each project
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-### Contact Component
-- Form validation with error states
-- Controlled input components
-- Submission status feedback
-- Navigation after successful submission
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-## Styling Features
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-- Modern gradient backgrounds
-- Smooth animations and transitions
-- Fully responsive design
-- Mobile-first approach
-- Professional color scheme
-- Hover effects and micro-interactions
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Browser Compatibility
+## Learn More
 
-This website works on all modern browsers:
-- Chrome/Chromium
-- Firefox
-- Safari
-- Edge
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-## Technologies Used
+To learn React, check out the [React documentation](https://reactjs.org/).
 
-- React 18 (via CDN)
-- React Router DOM 6 (via CDN)
-- Babel Standalone (for JSX transformation)
-- Vanilla CSS3
-- HTML5
+### Code Splitting
 
-## Customization
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-You can easily customize this portfolio by:
+### Analyzing the Bundle Size
 
-1. **Personal Information**: Update the content in each component
-2. **Projects**: Modify the projects array in the Projects component
-3. **Styling**: Adjust colors and layouts in styles.css
-4. **Contact**: Update contact information and form handling
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-## Future Enhancements
+### Making a Progressive Web App
 
-- Add actual API integration
-- Implement local storage for form data
-- Add animation libraries
-- Include a blog section
-- Add dark mode toggle
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+
+### Advanced Configuration
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+
+### Deployment
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+
+### `npm run build` fails to minify
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
